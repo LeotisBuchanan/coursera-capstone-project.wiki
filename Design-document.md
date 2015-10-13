@@ -5,7 +5,7 @@ The following is a detail diagram showing all the main components of the Diabete
 ![architecture diagram](https://rawgit.com/LeotisBuchanan/coursera-capstone-project/master/architecture.svg)
 
 
-### Main User Interface mocks
+####  Main User Interface mocks
 The following shows the main user interface components for the application.
 
 ##### Check-in activity user interface
