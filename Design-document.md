@@ -31,11 +31,11 @@ The following shows the main user interface components for the application.
 #### Implementation Considerations
 
 ##### What will the user interface look like for a Teen so it is quick and simple to use? What input and output information will the (at least) three different user interface screens provide?
-1. See the mock user interfaces
+*  See the mock user interfaces
 
 ##### How will Reminders be delivered to a Teen in a way that will help the Teen to use the app more frequently and consistently?
 
-1. As shown in application architecture diagram, the app will generate notifications at intervals. When the user clicks the notification the app will display the checkin screen. 
+* As shown in application architecture diagram, the app will generate notifications at intervals. When the user clicks the notification the app will display the checkin screen. 
 
 ##### What Questions will the Teens be asked? 
 The teen will be asked the following questions
