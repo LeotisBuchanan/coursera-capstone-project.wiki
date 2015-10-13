@@ -69,24 +69,23 @@ The teen will be asked the following questions
 
 *  The app will user various charts to visualize the teen blood glucose data. 
 
-#### How often should data be aggregated to communicate improvement or decline over time to the Teen or their Followers?
+##### How often should data be aggregated to communicate improvement or decline over time to the Teen or their Followers?
 
 * Daily
 
 
-
-#### How will Feedback data be transferred from a Teen's device to their Followers?
+##### How will Feedback data be transferred from a Teen's device to their Followers?
 1. All data will be transferred to the cloud based service periodically. This will done using UpdateData background service, that runs whenever data is changed. 
 
 
 
 
-#### How, when, and how often will the Teen or Follower user enter their account information? For example, will the user enter this information each time they run the app? Will they specify the information as part of a preference screen?
+##### How, when, and how often will the Teen or Follower user enter their account information? For example, will the user enter this information each time they run the app? Will they specify the information as part of a preference screen?
 
 1. The teen or follower will only enter their information when they first use the app. This information will be stored on the cloud server.It will be accessible by the teen or follower when they present a token.
 
 
-### Does the app really require two or more fundamental Android components? If so, which ones? For example, this app might benefit from using a ContentProvider (e.g., to store Questions) or from using a background Service that synchronizes local and remote data only when the device is connected to a WiFi network.
+##### Does the app really require two or more fundamental Android components? If so, which ones? For example, this app might benefit from using a ContentProvider (e.g., to store Questions) or from using a background Service that synchronizes local and remote data only when the device is connected to a WiFi network.
 
 1. ContentProvider: the app will use a contentprovider to store all entities, users, checkin data, followers, user preference etc
 
