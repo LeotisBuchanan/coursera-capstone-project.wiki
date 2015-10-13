@@ -51,12 +51,18 @@ The teen will be asked the following questions
 
 #### How will the Questions asked to a Teen be stored, e.g., will they be hard-coded (and thus not extensible without changing the program) or database-driven (and thus extensible without changing the program)?
 
+1. All questions will be stored in a database and will be access using a custom Content Provider component.
 
 
 
-How will the app handle missing data, e.g., skipped Check-Ins and/or Questions that aren’t answered by a Teen.
 
-How will a Teen choose with which Follower(s) to share their Check-In data? Likewise, how will a Teen choose which elements of their Check-In data to share?  Will the app’s sharing capabilities be integrated with social media sites, such as Facebook, Instagram, Vine, Twitter, etc.?
+#### How will a Teen choose with which Follower(s) to share their Check-In data? Likewise, how will a Teen choose which elements of their Check-In data to share? 
+
+1. An activity will display all the application followers.The teen can then grant permission to the followers that they want to share check in data with. 
+
+####  Will the app’s sharing capabilities be integrated with social media sites, such as Facebook, Instagram, Vine, Twitter, etc.?
+
+1. Not in this version
 
 How will the app provide feedback to the teen on their blood glucose data, behavioral data, and missing Check-In data? Will the Feedback be pushed to the device or pulled from the server?  
 
