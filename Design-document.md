@@ -28,16 +28,16 @@ The following shows the main user interface components for the application.
 <img src="https://raw.githubusercontent.com/LeotisBuchanan/coursera-capstone-project/master/login.png" alt="Feedback activity user interface" height="300" width="200"> 
 
 
-### Implementation Considerations
+#### Implementation Considerations
 
-#### What will the user interface look like for a Teen so it is quick and simple to use? What input and output information will the (at least) three different user interface screens provide?
+##### What will the user interface look like for a Teen so it is quick and simple to use? What input and output information will the (at least) three different user interface screens provide?
 1. See the mock user interfaces
 
-#### How will Reminders be delivered to a Teen in a way that will help the Teen to use the app more frequently and consistently?
+##### How will Reminders be delivered to a Teen in a way that will help the Teen to use the app more frequently and consistently?
 
 1. As shown in application architecture diagram, the app will generate notifications at intervals. When the user clicks the notification the app will display the checkin screen. 
 
-#### What Questions will the Teens be asked? 
+##### What Questions will the Teens be asked? 
 The teen will be asked the following questions
 
 1. What was your blood sugar level at [meal time/bedtime]?
@@ -52,28 +52,26 @@ The teen will be asked the following questions
 
 10. Were any of these things happening at the time you checked/should have checked your blood sugar: Rushing; feeling tired of diabetes; feeling sick; on the road; really hungry; wanting privacy; busy and didn’t want to stop; without supplies; feeling low; feeling high; having a lot of fun; tired
 
-#### How will the Questions asked to a Teen be stored, e.g., will they be hard-coded (and thus not extensible without changing the program) or database-driven (and thus extensible without changing the program)?
+##### How will the Questions asked to a Teen be stored, e.g., will they be hard-coded (and thus not extensible without changing the program) or database-driven (and thus extensible without changing the program)?
 
 1. All questions will be stored in a database and will be access using a custom Content Provider component.
 
 
 
 
-#### How will a Teen choose with which Follower(s) to share their Check-In data? Likewise, how will a Teen choose which elements of their Check-In data to share? 
+##### How will a Teen choose with which Follower(s) to share their Check-In data? Likewise, how will a Teen choose which elements of their Check-In data to share? 
 
-1. An activity will display all the application followers.The teen can then grant permission to the followers that they want to share check in data with. 
+*  An activity will display all the application followers.The teen can then grant permission to the followers that they want to share check in data with. 
 
-####  Will the app’s sharing capabilities be integrated with social media sites, such as Facebook, Instagram, Vine, Twitter, etc.?
 
-1. Not in this version
 
-How will the app provide feedback to the teen on their blood glucose data, behavioral data, and missing Check-In data? Will the Feedback be pushed to the device or pulled from the server?  
+##### How will the app provide feedback to the teen on their blood glucose data, behavioral data, and missing Check-In data? Will the Feedback be pushed to the device or pulled from the server?  
 
-1. The app will user various charts to visualize the teen blood glucose data. 
+*  The app will user various charts to visualize the teen blood glucose data. 
 
 #### How often should data be aggregated to communicate improvement or decline over time to the Teen or their Followers?
 
-1. Daily
+* Daily
 
 
 
