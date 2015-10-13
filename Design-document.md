@@ -32,7 +32,7 @@ Application
 
 ### Registration activity user interface
 
- <img src=https://raw.githubusercontent.com/LeotisBuchanan/coursera-capstone-project/master/register.png" alt="Feedback activity user interface" height="300" width="200"> 
+ <img src="https://raw.githubusercontent.com/LeotisBuchanan/coursera-capstone-project/master/register.png" alt="Feedback activity user interface" height="300" width="200"> 
 
 
 
