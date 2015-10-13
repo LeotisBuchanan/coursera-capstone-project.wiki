@@ -20,6 +20,14 @@ Application
 
 
 
+### checkin activity user interface
+
+![](https://cdn.rawgit.com/LeotisBuchanan/coursera-capstone-project/master/checkin.png)
+
+
+
+
+
 
 
 
