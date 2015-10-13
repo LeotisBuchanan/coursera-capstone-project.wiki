@@ -4,12 +4,12 @@ Application
 
 
 
-###  application architecture diagram
+###  Application architecture diagram
 
 ![architecture diagram](https://rawgit.com/LeotisBuchanan/coursera-capstone-project/master/architecture.svg)
 
 
-###  application activity flow
+###  Application activity flow
 
 
 
@@ -20,7 +20,7 @@ Application
 
 
 
-### checkin activity user interface
+### Check-in activity user interface
 
  <img src="https://cdn.rawgit.com/LeotisBuchanan/coursera-capstone-project/master/checkin.png" alt="Smiley face" height="150" width="100"> 
 
