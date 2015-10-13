@@ -22,7 +22,7 @@ Application
 
 ### checkin activity user interface
 
- <img src="https://cdn.rawgit.com/LeotisBuchanan/coursera-capstone-project/master/checkin.png" alt="Smiley face" height="42" width="42"> 
+ <img src="https://cdn.rawgit.com/LeotisBuchanan/coursera-capstone-project/master/checkin.png" alt="Smiley face" height="150" width="100"> 
 
 
 
