@@ -1,26 +1,29 @@
 ####  Application architecture diagram
 
+The following is a detail diagram showing all the main components of the Diabetes application.
+
 ![architecture diagram](https://rawgit.com/LeotisBuchanan/coursera-capstone-project/master/architecture.svg)
 
 
 ### Main User Interface mocks
+The following shows the main user interface components for the application.
 
-#### Check-in activity user interface
+##### Check-in activity user interface
 
  <img src="https://cdn.rawgit.com/LeotisBuchanan/coursera-capstone-project/master/checkin.png" alt="Smiley face" height="300" width="200"> 
 
 
-#### Feedback activity user interface
+##### Feedback activity user interface
 
  <img src="https://raw.githubusercontent.com/LeotisBuchanan/coursera-capstone-project/master/feedback.png" alt="Feedback activity user interface" height="300" width="200"> 
 
 
-#### Registration activity user interface
+##### Registration activity user interface
 
  <img src="https://raw.githubusercontent.com/LeotisBuchanan/coursera-capstone-project/master/register.png" alt="Feedback activity user interface" height="300" width="200"> 
 
 
-#### User Login activity user interface
+##### User Login activity user interface
 
 <img src="https://raw.githubusercontent.com/LeotisBuchanan/coursera-capstone-project/master/login.png" alt="Feedback activity user interface" height="300" width="200"> 
 
