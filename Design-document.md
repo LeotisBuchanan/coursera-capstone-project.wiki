@@ -1,24 +1,9 @@
-
-Application 
-
-
-
-
 ####  Application architecture diagram
 
 ![architecture diagram](https://rawgit.com/LeotisBuchanan/coursera-capstone-project/master/architecture.svg)
 
 
-####  Application activity flow
-
-
-
-
 ### Main User Interface mocks
-
-
-
-
 
 #### Check-in activity user interface
 
@@ -40,16 +25,16 @@ Application
 <img src="https://raw.githubusercontent.com/LeotisBuchanan/coursera-capstone-project/master/login.png" alt="Feedback activity user interface" height="300" width="200"> 
 
 
-## Implementation Considerations
+### Implementation Considerations
 
-### What will the user interface look like for a Teen so it is quick and simple to use? What input and output information will the (at least) three different user interface screens provide?
+#### What will the user interface look like for a Teen so it is quick and simple to use? What input and output information will the (at least) three different user interface screens provide?
 1. See the mock user interfaces
 
-### How will Reminders be delivered to a Teen in a way that will help the Teen to use the app more frequently and consistently?
+#### How will Reminders be delivered to a Teen in a way that will help the Teen to use the app more frequently and consistently?
 
 1. As shown in application architecture diagram, the app will generate notifications at intervals. When the user clicks the notification the app will display the checkin screen. 
 
-### What Questions will the Teens be asked? 
+#### What Questions will the Teens be asked? 
 The teen will be asked the following questions
 
 1. What was your blood sugar level at [meal time/bedtime]?
@@ -64,7 +49,8 @@ The teen will be asked the following questions
 
 10. Were any of these things happening at the time you checked/should have checked your blood sugar: Rushing; feeling tired of diabetes; feeling sick; on the road; really hungry; wanting privacy; busy and didn’t want to stop; without supplies; feeling low; feeling high; having a lot of fun; tired
 
-### How will the Questions asked to a Teen be stored, e.g., will they be hard-coded (and thus not extensible without changing the program) or database-driven (and thus extensible without changing the program)?
+#### How will the Questions asked to a Teen be stored, e.g., will they be hard-coded (and thus not extensible without changing the program) or database-driven (and thus extensible without changing the program)?
+
 
 
 
