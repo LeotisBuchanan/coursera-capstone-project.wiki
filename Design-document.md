@@ -66,26 +66,32 @@ The teen will be asked the following questions
 
 How will the app provide feedback to the teen on their blood glucose data, behavioral data, and missing Check-In data? Will the Feedback be pushed to the device or pulled from the server?  
 
-How often should data be aggregated to communicate improvement or decline over time to the Teen or their Followers?
+1. The app will user various charts to visualize the teen blood glucose data. 
 
-How will the app provide individualized notifications to the teen based on patterns of Check In data, such as too many high or low blood glucose values, behavioral data, and missing data? (Note: High blood glucose values > 150, low blood glucose values < 70)
+#### How often should data be aggregated to communicate improvement or decline over time to the Teen or their Followers?
 
-How will Feedback data be transferred from a Teen's device to their Followers?
-
-How will another Teen or Follower be notified that a Teen has shared Feedback? What will this notification look like?
-
-How will Feedback data be securely transferred to/from the server and shared only with the right Followers?
+1. Daily
 
 
-How, when, and how often will the Teen or Follower user enter their account information? For example, will the user enter this information each time they run the app? Will they specify the information as part of a preference screen?
 
-What user preferences can the user set? How will the app be informed of changes to these user preferences?
+#### How will Feedback data be transferred from a Teen's device to their Followers?
+1. All data will be transferred to the cloud based service periodically. This will done using UpdateData background service, that runs whenever data is changed. 
 
-How will the app handle concurrency issues, such as how will periodic updates occur - via server push or app pull? Will the data be pulled from the server in multiple requests or all at one time?
 
-How will the app use at least one advanced capability or API listed above? For example, will an animation be created to demonstrate app usage? Will Teens be allowed to take pictures of meter readings and share them to their Followers? Will push notifications from Followers be used to prompt Teens to share their data?
 
-Does the app really require two or more fundamental Android components? If so, which ones? For example, this app might benefit from using a ContentProvider (e.g., to store Questions) or from using a background Service that synchronizes local and remote data only when the device is connected to a WiFi network.
+
+#### How, when, and how often will the Teen or Follower user enter their account information? For example, will the user enter this information each time they run the app? Will they specify the information as part of a preference screen?
+
+1. The teen or follower will only enter their information when they first use the app. This information will be stored on the cloud server.It will be accessible by the teen or follower when they present a token.
+
+
+### Does the app really require two or more fundamental Android components? If so, which ones? For example, this app might benefit from using a ContentProvider (e.g., to store Questions) or from using a background Service that synchronizes local and remote data only when the device is connected to a WiFi network.
+
+1. ContentProvider: the app will use a contentprovider to store all entities, users, checkin data, followers, user preference etc
+
+2. The app will also use background services to communicate with the cloud service. 
+
+3. The app will also use a background service to synchronizes local and remote data.
 
 
 
