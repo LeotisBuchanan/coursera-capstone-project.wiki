@@ -22,7 +22,8 @@ Application
 
 ### checkin activity user interface
 
-![](https://cdn.rawgit.com/LeotisBuchanan/coursera-capstone-project/master/checkin.png)
+ <img src="https://cdn.rawgit.com/LeotisBuchanan/coursera-capstone-project/master/checkin.png" alt="Smiley face" height="42" width="42"> 
+
 
 
 
