@@ -54,7 +54,7 @@ The teen will be asked the following questions
 
 ##### How will the Questions asked to a Teen be stored, e.g., will they be hard-coded (and thus not extensible without changing the program) or database-driven (and thus extensible without changing the program)?
 
-1. All questions will be stored in a database and will be access using a custom Content Provider component.
+* All questions will be stored in a database and will be access using a custom Content Provider component.
 
 
 
